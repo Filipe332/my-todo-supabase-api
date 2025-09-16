@@ -1,0 +1,7 @@
+# Pastas de ambiente virtual
+venv/
+*.env
+
+# Python
+__pycache__/
+*.pyc
